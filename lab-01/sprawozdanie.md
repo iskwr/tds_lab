@@ -1,4 +1,7 @@
-# Laboratorium 1 – [temat]
+# Laboratorium 1
+Repozytorium — https://github.com/iskwr/tds_lab.git
+Aplikacja — Codex na Windows
+Model i poziom rozumowania — GTP-6.2 Sol Średni
 
 ## Jaki wynik zlecono, jakie zmiany były dozwolone i o jakie informacje do odbioru poproszono agenta?
 Zleciłam przygotowanie results/exercise-summary.json na podstawie data/exercise.csv. W pierwszym etapie kod, dane i testy miały pozostać bez zmian. W drugim zezwoliłam zmianę jednej etykiety, a ponowne wygenerowanie raportu zleciłam osobno. Poprosiłam o pokazanie poleceń, wyników ich wykonania, treści raportu, wyniku testu i ewentualnych problemów.
